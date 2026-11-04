@@ -19,7 +19,7 @@ setupRoutes(app, mobinime)
 
 if (require.main === module) {
     app.listen(port, () => {
-        console.log(`WibuKon running at http://localhost:${port}`)
+        console.log(`AnimeKitsu running at http://localhost:${port}`)
     })
 }
 

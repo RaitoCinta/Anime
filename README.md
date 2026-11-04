@@ -1,18 +1,18 @@
-# Dokumentasi Project WibuKon
+# Dokumentasi Project AnimeKitsu
 
-WibuKon adalah platform web streaming anime modern yang dibangun menggunakan Node.js, Express, dan EJS untuk server-side rendering, dengan Tailwind CSS via CDN.
+AnineKitsu adalah platform web streaming anime modern yang dibangun menggunakan Node.js, Express, dan EJS untuk server-side rendering, dengan Tailwind CSS via CDN.
 
 ---
 
 ## Struktur Direktori
 
 ```text
-Wibukon/
+AnimeKitsu/
 ├── lib/
 │   └── ServerData.js        # Provider API data anime (Mobinime)
 ├── public/
-│   ├── wibukon-banner.jpg
-│   └── wibukon.jpg
+│   ├── AnimeKitsu-banner.jpg
+│   └── AnimeKitsu.jpg
 ├── routes/
 │   ├── index.js             # Aggregator semua route
 │   ├── home.js              # GET /
