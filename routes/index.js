@@ -4,8 +4,10 @@ const searchRoute = require('./search')
 const aboutRoute = require('./about')
 const animeRoute = require('./anime')
 const watchRoute = require('./watch')
+const sitemapRoute = require('./sitemap')
 
 module.exports = (app, mobinime) => {
+    app.use('/', sitemapRoute(mobinime))
     app.use('/', homeRoute(mobinime))
     app.use('/schedule', scheduleRoute(mobinime))
     app.use('/search', searchRoute(mobinime))
